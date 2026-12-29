@@ -8,6 +8,14 @@ const router = Router();
 const withGrade = (s) => ({ id: s.id, name: s.name, marks: s.marks, grade: getGrade(s.marks) });
 const isValidId = (id) => mongoose.isObjectIdOrHexString(id);
 
+// POST /api/students/search (safe version)
+router.post("/search", async (req, res) => {
+  const name = req.body?.name;
+  if (typeof name !== "string") return res.status(400).json({ errors: ["Name must be text."] });
+  const students = await Student.find({ name });
+  res.json(students.map(withGrade));
+});
+
 router.get("/", async (req, res) => {
   const min = Number(req.query.minMarks ?? 0) || 0;
    const students = await Student.find({ marks: mongoose.trusted({ $gte: min }) }).sort({ _id: 1 });
