@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "6b335a37490bb52079ae98f3"
+  },
+  "name": "Nimali",
+  "marks": 78,
+  "moduleCode": "HDIT 12103"
+},
+{
+  "_id": {
+    "$oid": "6b335a37490bb52079ae98f4"
+  },
+  "name": "Kavin",
+  "marks": 64,
+  "moduleCode": "HDIT 12103"
+},
+{
+  "_id": {
+    "$oid": "6b335a37490bb52079ae98f5"
+  },
+  "name": "Fathima",
+  "marks": 91,
+  "moduleCode": "HDIT 12103"
+},
+{
+  "_id": {
+    "$oid": "6b33a742dc05a2855d147145"
+  },
+  "name": "Tharindu",
+  "marks": 45,
+  "moduleCode": "HDIT 12103",
+  "createdAt": {
+    "$date": "2026-12-29T12:27:46.614Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-29T12:27:46.614Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b33b563e60078946b739fef"
+  },
+  "name": "Dilani",
+  "marks": 95,
+  "moduleCode": "HDIT 12103",
+  "createdAt": {
+    "$date": "2026-12-29T13:28:03.088Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-29T13:28:03.088Z"
+  },
+  "__v": 0
+}]
